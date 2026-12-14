@@ -98,7 +98,7 @@ Cost of adding them: about 1.5 points on the Stanford test split (make top-1
   80 images/second on one CPU core; about 30 minutes total.
 - **Unknown-make gate**: the 10th percentile of validation make-confidence
   (0.244). Below that the answer is "unknown make".
-- **Cost**: 7 MB model file, ~30 ms per photo on one CPU core.
+- **Cost**: 7 MB model file, ~5 ms per photo on one CPU core (about 200 photos per second).
 
 ## Where it fails
 
@@ -154,7 +154,7 @@ threshold.
 
 ## Server API or on-device?
 
-**Server API for now**: 7 MB model, 30 ms per photo on one CPU core, and a fix
+**Server API for now**: 7 MB model, ~5 ms per photo on one CPU core, and a fix
 is a deploy instead of a Play Store release.
 
 **On-device is realistic with this model size** (7 MB, MobileNetV3-Small): export
