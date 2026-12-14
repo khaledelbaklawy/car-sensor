@@ -1,0 +1,346 @@
+{
+ "checkpoint": "ft_v2.pt",
+ "test_images": 8121,
+ "model_top1": 0.6077,
+ "model_top3": 0.7851,
+ "make_top1": 0.725,
+ "make_top3": 0.8702,
+ "n_makes": 54,
+ "n_classes": 200,
+ "per_make": [
+  {
+   "make": "Kia",
+   "test_images": 20,
+   "recall": 0.95
+  },
+  {
+   "make": "MINI",
+   "test_images": 36,
+   "recall": 0.944
+  },
+  {
+   "make": "Chery",
+   "test_images": 11,
+   "recall": 0.909
+  },
+  {
+   "make": "Jeep",
+   "test_images": 218,
+   "recall": 0.867
+  },
+  {
+   "make": "MG",
+   "test_images": 27,
+   "recall": 0.852
+  },
+  {
+   "make": "McLaren",
+   "test_images": 44,
+   "recall": 0.841
+  },
+  {
+   "make": "Rolls-Royce",
+   "test_images": 112,
+   "recall": 0.821
+  },
+  {
+   "make": "Audi",
+   "test_images": 580,
+   "recall": 0.816
+  },
+  {
+   "make": "Cadillac",
+   "test_images": 128,
+   "recall": 0.805
+  },
+  {
+   "make": "AM General",
+   "test_images": 44,
+   "recall": 0.795
+  },
+  {
+   "make": "Chevrolet",
+   "test_images": 894,
+   "recall": 0.789
+  },
+  {
+   "make": "Bugatti",
+   "test_images": 75,
+   "recall": 0.787
+  },
+  {
+   "make": "Bentley",
+   "test_images": 234,
+   "recall": 0.774
+  },
+  {
+   "make": "Lamborghini",
+   "test_images": 158,
+   "recall": 0.772
+  },
+  {
+   "make": "FIAT",
+   "test_images": 60,
+   "recall": 0.767
+  },
+  {
+   "make": "BMW",
+   "test_images": 524,
+   "recall": 0.763
+  },
+  {
+   "make": "Dodge",
+   "test_images": 623,
+   "recall": 0.762
+  },
+  {
+   "make": "Ferrari",
+   "test_images": 162,
+   "recall": 0.759
+  },
+  {
+   "make": "Isuzu",
+   "test_images": 40,
+   "recall": 0.75
+  },
+  {
+   "make": "Chrysler",
+   "test_images": 256,
+   "recall": 0.746
+  },
+  {
+   "make": "Ford",
+   "test_images": 514,
+   "recall": 0.741
+  },
+  {
+   "make": "Land Rover",
+   "test_images": 84,
+   "recall": 0.738
+  },
+  {
+   "make": "Spyker",
+   "test_images": 87,
+   "recall": 0.736
+  },
+  {
+   "make": "Mercedes-Benz",
+   "test_images": 257,
+   "recall": 0.735
+  },
+  {
+   "make": "HUMMER",
+   "test_images": 82,
+   "recall": 0.732
+  },
+  {
+   "make": "smart",
+   "test_images": 40,
+   "recall": 0.725
+  },
+  {
+   "make": "Skoda",
+   "test_images": 14,
+   "recall": 0.714
+  },
+  {
+   "make": "Scion",
+   "test_images": 41,
+   "recall": 0.707
+  },
+  {
+   "make": "Hyundai",
+   "test_images": 409,
+   "recall": 0.689
+  },
+  {
+   "make": "Aston Martin",
+   "test_images": 157,
+   "recall": 0.688
+  },
+  {
+   "make": "Honda",
+   "test_images": 160,
+   "recall": 0.675
+  },
+  {
+   "make": "Toyota",
+   "test_images": 164,
+   "recall": 0.671
+  },
+  {
+   "make": "Volvo",
+   "test_images": 129,
+   "recall": 0.667
+  },
+  {
+   "make": "Ram",
+   "test_images": 41,
+   "recall": 0.659
+  },
+  {
+   "make": "Renault",
+   "test_images": 32,
+   "recall": 0.656
+  },
+  {
+   "make": "GMC",
+   "test_images": 235,
+   "recall": 0.655
+  },
+  {
+   "make": "Maybach",
+   "test_images": 29,
+   "recall": 0.655
+  },
+  {
+   "make": "Suzuki",
+   "test_images": 166,
+   "recall": 0.651
+  },
+  {
+   "make": "Nissan",
+   "test_images": 170,
+   "recall": 0.641
+  },
+  {
+   "make": "Geo",
+   "test_images": 44,
+   "recall": 0.636
+  },
+  {
+   "make": "Buick",
+   "test_images": 156,
+   "recall": 0.628
+  },
+  {
+   "make": "Plymouth",
+   "test_images": 44,
+   "recall": 0.614
+  },
+  {
+   "make": "Volkswagen",
+   "test_images": 131,
+   "recall": 0.595
+  },
+  {
+   "make": "Acura",
+   "test_images": 240,
+   "recall": 0.575
+  },
+  {
+   "make": "Mitsubishi",
+   "test_images": 47,
+   "recall": 0.574
+  },
+  {
+   "make": "Lincoln",
+   "test_images": 39,
+   "recall": 0.564
+  },
+  {
+   "make": "Tesla",
+   "test_images": 38,
+   "recall": 0.553
+  },
+  {
+   "make": "Infiniti",
+   "test_images": 66,
+   "recall": 0.545
+  },
+  {
+   "make": "Mazda",
+   "test_images": 36,
+   "recall": 0.472
+  },
+  {
+   "make": "Jaguar",
+   "test_images": 46,
+   "recall": 0.457
+  },
+  {
+   "make": "Daewoo",
+   "test_images": 45,
+   "recall": 0.444
+  },
+  {
+   "make": "Fisker",
+   "test_images": 43,
+   "recall": 0.442
+  },
+  {
+   "make": "Porsche",
+   "test_images": 43,
+   "recall": 0.419
+  },
+  {
+   "make": "Eagle",
+   "test_images": 46,
+   "recall": 0.326
+  }
+ ],
+ "top_confusions": [
+  {
+   "true": "Dodge",
+   "predicted": "Chevrolet",
+   "count": 42
+  },
+  {
+   "true": "GMC",
+   "predicted": "Chevrolet",
+   "count": 34
+  },
+  {
+   "true": "Chevrolet",
+   "predicted": "Dodge",
+   "count": 31
+  },
+  {
+   "true": "Ford",
+   "predicted": "Chevrolet",
+   "count": 25
+  },
+  {
+   "true": "BMW",
+   "predicted": "Audi",
+   "count": 22
+  },
+  {
+   "true": "Dodge",
+   "predicted": "Ford",
+   "count": 20
+  },
+  {
+   "true": "Ford",
+   "predicted": "Dodge",
+   "count": 20
+  },
+  {
+   "true": "Chevrolet",
+   "predicted": "GMC",
+   "count": 17
+  },
+  {
+   "true": "Dodge",
+   "predicted": "Mercedes-Benz",
+   "count": 17
+  },
+  {
+   "true": "Hyundai",
+   "predicted": "Chevrolet",
+   "count": 17
+  }
+ ],
+ "by_source": {
+  "commons": {
+   "n": 104,
+   "make_top1": 0.7981,
+   "model_top1": 0.7981
+  },
+  "stanford": {
+   "n": 8017,
+   "make_top1": 0.7241,
+   "model_top1": 0.6052
+  }
+ }
+}
